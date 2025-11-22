@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-math"
+version = "0.0.0"
+description = "A simple collection of math functionality"
+authors = [{name="Eleftheria Anastasia Beres", email="eberes@cs.washington.edu"}, {name="Second Author", email="fake@email.com"}]
+readme = "README.md"
+license = {file = "LICENSE"}
